@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-dark-900 text-white antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  
+  .font-serif {
+    font-family: 'Merriweather', Georgia, serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-yellow-primary hover:bg-yellow-dark text-dark-900 font-semibold px-6 py-3 rounded-lg transition-all duration-300 transform hover:scale-105;
+  }
+  
+  .btn-secondary {
+    @apply border-2 border-yellow-primary text-yellow-primary hover:bg-yellow-primary hover:text-dark-900 font-semibold px-6 py-3 rounded-lg transition-all duration-300;
+  }
+  
+  .card {
+    @apply bg-dark-800 rounded-xl p-6 border border-dark-700 hover:border-yellow-primary/30 transition-all duration-300;
+  }
+  
+  .input-field {
+    @apply w-full bg-dark-700 border border-dark-600 rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:border-yellow-primary focus:ring-2 focus:ring-yellow-primary/20 outline-none transition-all;
+  }
+  
+  .section-title {
+    @apply text-4xl md:text-5xl font-bold mb-6;
+  }
+  
+  .gradient-text {
+    @apply bg-gradient-to-r from-yellow-primary to-yellow-light bg-clip-text text-transparent;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0A0A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FBBF24;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D97706;
+}
