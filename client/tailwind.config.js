@@ -9,8 +9,8 @@ export default {
     extend: {
       colors: {
         yellow: {
-          primary: '#FBBF24',
-          light: '#FCD34D',
+          primary: '#ffdf12',
+          light: '#ffd54d',
           dark: '#D97706',
         },
         dark: {

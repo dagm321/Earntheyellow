@@ -22,12 +22,14 @@ const Navbar = () => {
   }, [location]);
 
   const navLinks = [
-    { name: 'Home', path: '/' },
+
     { name: 'About', path: '/about' },
    { name: <>What Explains<br />What’s Happening</>, path: '/philosophy' },
     { name: 'Articles', path: '/articles' },
     { name: 'Selected Works', path: '/selected-works' },
+    { name: 'Book Club', path: '/book-club' },
     { name: 'Contact', path: '/contact' },
+
   ];
 
   return (
